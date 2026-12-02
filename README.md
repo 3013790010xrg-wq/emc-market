@@ -4,14 +4,14 @@ EMC Market 是 ProjectE 的 Minecraft Java 版附属模组。它提供独立的�
 
 ## 安装
 
-从 [GitHub Releases](https://github.com/3013790010xrg-wq/emc-market/releases/latest) 下载与游戏版本对应的安装 JAR，把它和 ProjectE 放进实例的 `mods` 文件夹。升级时替换旧版 EMC Market JAR。
+将对应版本的安装 JAR 和 ProjectE 放进实例的 `mods` 文件夹。升级时替换旧版 EMC Market JAR。
 
-| Minecraft | 模组加载器 | Java | ProjectE |
-| --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.119 或更高的 21.1.x | 21 | [PE1.1.0](https://www.curseforge.com/minecraft/mc-mods/projecte/files/6611984) |
-| 1.20.1 | Forge 47.x | 17 | [PE1.0.1](https://www.curseforge.com/minecraft/mc-mods/projecte/files/4901949) |
+| Minecraft | 安装包 | 模组加载器 | Java | ProjectE |
+| --- | --- | --- | --- | --- |
+| 1.21.1 | [EMC Market 1.3.1](https://github.com/3013790010xrg-wq/emc-market/releases/download/v1.3.1/emc-market-1.21.1-1.3.1.jar) | NeoForge 21.1.119 或更高的 21.1.x | 21 | [PE1.1.0](https://www.curseforge.com/minecraft/mc-mods/projecte/files/6611984) |
+| 1.20.1 | [EMC Market 1.3.0](https://github.com/3013790010xrg-wq/emc-market/releases/download/v1.3.0/emc-market-1.20.1-1.3.0.jar) | Forge 47.x | 17 | [PE1.0.1](https://www.curseforge.com/minecraft/mc-mods/projecte/files/4901949) |
 
-两个版本都已在单人存档中通过实测。
+1.21.1 的 1.3.1 修复了开启菜单背景模糊时，交易桌和银行界面文字及图表发糊的问题。
 
 ## 使用
 
